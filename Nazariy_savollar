@@ -1,6 +1,12 @@
-1.CompletableFuture va Future farqi->Future natija oladi
-completableFuture futurga nisbatan kuchliroq varianti
+ 1 .CompletableFuture va Future farqi --> Future asinxron vazifaning natijasini olish uchun ishlatiladi.
+U faqat natijani qaytaradi va get() metodi orqali natijani kutishga majbur qiladi.
+Completablefuture esa futurening rivojlangan ko'rinishi,asinxron vazifalarini birlashtirish va xatolar boshqarish imkonyat beradi.
 
-2.Thread pools ->  bu oldindan yaratilgan treadlar
+ 2 .Thread pools -->  bu oldindan yaratilgan treadlar toplami bolib,yangi vazifalarni bajarish uchun qayta ishlatiladi.
+ Agar har bir vazifa uchun yangi thread yaratilsa xotira kop sarflanadi,dastur sekinlashadi thread pool esa mavjud threadlar qayta ishlatad.
 
-3.Thread-safe collection->xavfsiz thread safe collection u data va vaqt togri chiqishi uchun kerak
+ 3 .Thread-safe collection --> bir nechta thread bir vaqtning ozida collection bilan ishlaganda ham malumotlar buzilib ketmaydigan collection.
+
+
+
+
